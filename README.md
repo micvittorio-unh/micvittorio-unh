@@ -1,7 +1,8 @@
 # Michele Vittorio
 
-**Director, Center for Analytics · University of New Haven**
-Machine learning and geospatial analytics for **national security, criminal justice, energy and the environment**.
+**Applied machine learning & geospatial analytics for national security, criminal justice and environmental policy**
+
+I direct a university applied-analytics center and teach data analytics, visualization, and AI for criminal justice and national security. This account holds my personal open-source work. Views and code are my own and are not endorsed by my employer.
 
 I build open, tested and reusable tools that turn free satellite, sensor and administrative data into evidence for decisions. Everything here is MIT-licensed: use it in your agency, classroom, newsroom or NGO.
 
@@ -48,6 +49,6 @@ I build open, tested and reusable tools that turn free satellite, sensor and adm
 - 🔓 **Free data first.** Loaders and links point to Copernicus, NASA, NOAA, USGS, ACLED and open government data.
 - 📏 **Honest validation.** Spatial and temporal cross-validation, calibration, and comparison against simple baselines.
 - 🧭 **Responsible use.** Each README states what the method can and cannot support.
-- 🤖 **AI-assisted, openly.** These repos were developed with AI assistance (Anthropic's Claude), disclosed as a co-author on every commit.
+- 🤖 **AI-assisted, openly.** Built with modern AI-assisted development tools; contributions are disclosed in each repository's commit history.
 
-📫 Reach me at [mvittorio.dev@proton.me](mailto:mvittorio.dev@proton.me) · Teaching: data analytics, visualization, ML and AI for criminal justice and national security
+📫 Reach me at [mvittorio.dev@proton.me](mailto:mvittorio.dev@proton.me)
